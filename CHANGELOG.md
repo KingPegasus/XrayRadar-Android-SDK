@@ -4,6 +4,25 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.1] - 2026-12-27
+
+### Fixed
+
+- **Android 7 (API 24/25)** — Event and breadcrumb timestamps no longer use `java.time.Instant`, which needs API 26 or core library desugaring in the host app. Timestamps are still UTC ISO 8601, now always with milliseconds.
+- **Reported SDK version** — Events and the `User-Agent` header now report the actual SDK version; 0.3.0 still identified itself as 0.2.0.
+
+### Changed
+
+- **Build toolchain** — Gradle 9.9.4, Android Gradle Plugin 9.5.3, KSP 2.3.16. The published dependencies, public API and `minSdk` (24) are unchanged.
+- **CI** — GitHub Actions are pinned to the exact commits of their latest releases, and workflows default to read-only access.
+
+### Security
+
+- **Build-time libraries** — Patched versions of Guava, commons-lang3, httpclient, jose4j, Bouncy Castle and JDOM are forced on the plugin, lint and KSP classpaths. None of them ship in the SDK.
+- **Gradle download** — The wrapper now verifies the Gradle distribution's SHA-256 checksum.
+- **CI script injection** — The pull request branch name is no longer interpolated into a shell command in the coverage badge job.
+
+
 ## [0.3.0] - 2026-11-14
 
 ### Changed
@@ -52,6 +71,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - CI:
   - Unit tests and JaCoCo coverage artifact upload
 
+[0.3.1]: https://github.com/KingPegasus/XrayRadar-Android-SDK/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/KingPegasus/XrayRadar-Android-SDK/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/KingPegasus/XrayRadar-Android-SDK/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/KingPegasus/XrayRadar-Android-SDK/releases/tag/v0.1.0

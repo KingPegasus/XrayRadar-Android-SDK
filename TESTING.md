@@ -57,7 +57,7 @@ Use the project wrapper (`./gradlew`) from the repo root, not the system `gradle
 If you see **Missing gradle/wrapper/gradle-wrapper.jar**, generate the wrapper (requires a system Gradle or JDK):
 
 ```bash
-gradle wrapper --gradle-version 8.10.2
+gradle wrapper --gradle-version 9.9.4
 ```
 
 Then run the test/coverage commands below. Commit `gradle/wrapper/gradle-wrapper.jar` so others and CI don’t need to do this.
