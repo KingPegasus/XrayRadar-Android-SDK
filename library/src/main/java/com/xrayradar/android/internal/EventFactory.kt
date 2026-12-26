@@ -13,7 +13,7 @@ import java.util.UUID
 
 internal object EventFactory {
     private const val SDK_NAME = "xrayradar.android"
-    private const val SDK_VERSION = "0.2.0"
+    private const val SDK_VERSION = "0.3.1"
 
     fun messageEvent(
         message: String,

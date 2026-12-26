@@ -29,7 +29,7 @@ plugins {
 
 allprojects {
     group = "com.xrayradar"
-    version = "0.3.0"
+    version = "0.3.1"
 }
 
 // Lint and KSP resolve their own classpaths in each module, which the buildscript constraints don't cover.
