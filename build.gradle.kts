@@ -2,7 +2,7 @@
 // Build-time only: none of these reach the published library. Drop each one once the tools ship a fixed version.
 buildscript {
     val patchedBuildLibraries = listOf(
-        "com.google.guava:guava:33.7.2-jre",
+        "com.google.guava:guava:33.8.0-jre",
         "org.apache.commons:commons-lang3:3.22.0",
         "org.apache.httpcomponents:httpclient:4.5.14",
         "org.bitbucket.b_c:jose4j:0.9.7",
